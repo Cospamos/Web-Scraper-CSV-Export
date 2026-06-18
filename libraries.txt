@@ -1,0 +1,32 @@
+# Libraries installed for Web Scraper + CSV Export
+# Install all: pip install -r requirements.txt
+
+# === Core dependencies ===
+
+requests==2.34.2
+# HTTP library for fetching web pages
+# Install: pip install requests
+
+beautifulsoup4==4.15.0
+# HTML parser for extracting data from pages
+# Install: pip install beautifulsoup4
+
+# === Standard library modules (no install needed) ===
+
+csv
+# Built-in module for reading and writing CSV files
+
+logging
+# Built-in module for structured log output
+
+time
+# Built-in module for adding delays between requests
+
+# === Transitive dependencies (installed automatically) ===
+
+soupsieve==2.8.4        # CSS selector engine used by BeautifulSoup
+certifi==2026.6.17      # SSL certificates (used by requests)
+charset-normalizer==3.4.7  # Encoding detection (used by requests)
+idna==3.18              # Internationalized domain names (used by requests)
+urllib3==2.7.0          # Low-level HTTP client (used by requests)
+typing-extensions==4.15.0  # Backported type hints (used by beautifulsoup4)
